@@ -1,22 +1,19 @@
 class Solution:
     def maximumTripletValue(self, nums: List[int]) -> int:
-        l=len(nums)
-        i=0
-        res=0
-        md=0
-        for k in nums:
-            res=max(res, md*k)     
-            md=max(md, i-k)
-            i=max(i, k)     
+        n=len(nums)
+        nums=[0]+nums+[0]
+        p3=[0]*n
+        for j in range(1, n):
+            print(max(nums[:j]))
+            p3[j]=(max(nums[:j])- nums[j])* max(nums[j+1:])
 
-        return res 
+        return max(p3)
 
 
         
+
+
+
+
         
-
-            
-
-
-
         
