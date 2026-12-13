@@ -3,7 +3,6 @@ class Solution:
         k=''
         for i in range(len(s)):
             if s[i].isdigit():
-                print(chr(ord(s[i-1])+int(s[i])))
                 k+=chr(ord(s[i-1])+int(s[i]))
             else:
                 k+=s[i]
